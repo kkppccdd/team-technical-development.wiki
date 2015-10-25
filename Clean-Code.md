@@ -24,3 +24,8 @@
 **Use Exceptions rather than Return codes**
 
 **Don't return Null**
+
+
+## Also See
+
+[Clean Code: Reducing WTFs Per Minute](https://www.42lines.net/2012/07/06/clean-code-reducing-wtfs-per-minute/)
